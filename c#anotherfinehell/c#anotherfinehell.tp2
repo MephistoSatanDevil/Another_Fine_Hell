@@ -102,6 +102,12 @@ LANGUAGE ~Spanish~
 	 ~c#anotherfinehell/translations/spanish/game.tra~
 	 ~c#anotherfinehell/translations/spanish/journal.tra~
 
+LANGUAGE ~Simplified Chinese~
+         ~schinese~
+         ~c#anotherfinehell/translations/schinese/setup.tra~
+	 ~c#anotherfinehell/translations/schinese/game.tra~
+	 ~c#anotherfinehell/translations/schinese/journal.tra~
+
 BEGIN @100000 /* ~Another Fine Hell - Optional Ending for SoD and BGII Closure~ */ DESIGNATED 0
 LABEL C#AnotherFineHell-Main
 	REQUIRE_PREDICATE (GAME_INCLUDES ~sod~) @100001 /* ~This component is only compatible with SoD and EET.~ */
